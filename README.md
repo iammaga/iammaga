@@ -46,6 +46,7 @@
   <img src="https://skillicons.dev/icons?i=docker" alt="Docker Icon" class="icon" style="width: 50px; height: 50px;"/>
   <img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes Icon" class="icon" style="width: 50px; height: 50px;"/>
   <img src="https://skillicons.dev/icons?i=redis" alt="Redis Icon" class="icon" style="width: 50px; height: 50px;"/>
+  <img src="https://skillicons.dev/icons?i=rabbitmq" alt="Rabbitmq Icon" class="icon" style="width: 50px; height: 50px;"/>
   <img src="https://skillicons.dev/icons?i=githubactions" alt="Githubactions Icon" class="icon" style="width: 50px; height: 50px;"/>
   <img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu Icon" class="icon" style="width: 50px; height: 50px;"/>
   <img src="https://skillicons.dev/icons?i=gulp" alt="Gulp Icon" class="icon" style="width: 50px; height: 50px;"/>
