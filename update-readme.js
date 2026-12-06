@@ -19,8 +19,8 @@ const readmePath = path.join(__dirname, "README.md");
 
 let readmeContent = fs.readFileSync(readmePath, "utf-8");
 
-readmeContent = readmeContent.replace(/{{age}}/g, age.toString());
-readmeContent = readmeContent.replace(/{{experience}}/g, experience.toString());
+readmeContent = readmeContent.replace(/I'm \*\*\d+\*\* years old/, `I'm **${age}** years old`);
+readmeContent = readmeContent.replace(/have \*\*\d+\*\*\+/, `have **${experience}**+`);
 
 fs.writeFileSync(readmePath, readmeContent);
 
